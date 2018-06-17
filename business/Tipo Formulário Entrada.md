@@ -1,5 +1,3 @@
-# Tipo Formulário Entrada
-
 Este documento descreve a entidade do Tipo Formulário de Entrada.
 
 | Campo | Tipo     | Descrição                  | Obrigatório | Padrão |

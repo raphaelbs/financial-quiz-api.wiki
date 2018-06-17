@@ -1,5 +1,3 @@
-# Formulário Saida
-
 Este documento descreve a entidade do Formulário de Saída.
 
 Esta entidade contém os valores do [Formulário Entrada](./form-input.md). Representa os dados salvos no banco de dados.

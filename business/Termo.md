@@ -1,5 +1,3 @@
-# Termo
-
 Este documento descreve a entidade do Termo.
 
 | Campo | Tipo     | Descrição         | Obrigatório | Padrão |

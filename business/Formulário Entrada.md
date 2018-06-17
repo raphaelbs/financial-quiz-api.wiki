@@ -1,5 +1,3 @@
-# Formulário Entrada
-
 Este documento descreve a entidade do Formulário de Entrada.
 
 Esta entidade contém campos e seus tipos para apresentação dinâmica. Representa o cadastro do formulário que será apresentado na tela.

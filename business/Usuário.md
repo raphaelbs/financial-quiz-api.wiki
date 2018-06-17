@@ -1,5 +1,3 @@
-# Usuário
-
 Este documento descreve a entidade do usuário.
 
 | Campo              | Tipo                            | Descrição                                | Obrigatório | Padrão |
@@ -10,4 +8,4 @@ Este documento descreve a entidade do usuário.
 
 ---
 
-[[← Página acima: Entidades]](./readme.md)
+[[← Página acima: Entidades]](./Negócio.md)

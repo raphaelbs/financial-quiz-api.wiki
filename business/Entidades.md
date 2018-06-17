@@ -1,5 +1,3 @@
-# Entidades
-
 Abaixo estão documentadas as entidades utilizadas nesta API.
 
 | Entidade                                           | Descrição                                                                                                      |
@@ -12,4 +10,4 @@ Abaixo estão documentadas as entidades utilizadas nesta API.
 
 ---
 
-[[← Página acima: Financial Quiz Api]](./../Financial-Quiz-Api.md)
+[[← Página acima: Financial Quiz Api]](./../Home.md)

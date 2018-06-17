@@ -13,5 +13,5 @@ Api desenvolvida em Nodejs utilizando o framework [Nest](https://docs.nestjs.com
 
 Dividida em partes:
 
-- [Negócio](./business/readme.md)
+- [Entidades](./business/Entidades.md)
 - [Implementação](./code/readme.md)
