@@ -1,5 +1,3 @@
-# Financial Quiz Api
-
 ## Demo
 
 Api publicada no `Heroku`:
