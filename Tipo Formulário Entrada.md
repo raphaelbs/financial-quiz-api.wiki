@@ -8,4 +8,4 @@ Este documento descreve a entidade do Tipo Formulário de Entrada.
 
 ---
 
-[[← Página acima: Entidades]](./readme.md)
+[[← Página acima: Entidades]](./Entidades.md)

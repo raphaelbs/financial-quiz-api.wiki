@@ -1,8 +1,9 @@
-**Entidades**
+**[[Entidades]]**
 * [[Formulário Entrada]]
 * [[Formulário Saída]]
 * [[Termo]]
 * [[Tipo Formulário Entrada]]
 * [[Usuário]]
 
-**Implementação**
+**[[Implementação]]**
+* [[Como Utilizar]]

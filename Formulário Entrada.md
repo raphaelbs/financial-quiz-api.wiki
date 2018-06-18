@@ -13,4 +13,4 @@ Esta entidade contém campos e seus tipos para apresentação dinâmica. Represe
 
 ---
 
-[[← Página acima: Entidades]](./readme.md)
+[[← Página acima: Entidades]](./Entidades.md)
