@@ -8,4 +8,4 @@ Este documento descreve a entidade do Termo.
 
 ---
 
-[[← Página acima: Entidades]](./Entidades.md)
+[[Entidades]]

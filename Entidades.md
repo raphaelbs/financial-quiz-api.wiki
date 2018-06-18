@@ -10,4 +10,4 @@ Abaixo estão documentadas as entidades utilizadas nesta API.
 
 ---
 
-[[← Página acima: Financial Quiz Api]](./Home.md)
+[[Home]]

@@ -5,12 +5,12 @@ Esta entidade contém campos e seus tipos para apresentação dinâmica. Represe
 | Campo    | Tipo                                    | Descrição                                               | Obrigatório | Padrão |
 | -------- | --------------------------------------- | ------------------------------------------------------- | ----------- | ------ |
 | \_id     | ObjectId                                | Id único                                                | sim         | -      |
-| type     | [form_input_type](./Tipo Formulário Entrada.md) | Tipo do formulário de entrada                           | sim         | -      |
+| type     | [form_input_type](Tipo Formulário Entrada) | Tipo do formulário de entrada                           | sim         | -      |
 | label    | string                                  | Descrição do formulário, a pergunta a ser respondida    | não         | -      |
 | key      | string                                  | Chave para identificação do conteúdo deste formulário   | não         | -      |
 | required | boolean                                 | Obrigatoriedade deste formulário de entrada             | sim         | false  |
-| children | Array<[form_input](./Formulário Entrada.md)>    | Conjunto de formulários de entrada que pertencem a este | não         | -      |
+| children | Array<[form_input](Formulário Entrada)>    | Conjunto de formulários de entrada que pertencem a este | não         | -      |
 
 ---
 
-[[← Página acima: Entidades]](./Entidades.md)
+[[Entidades]]
