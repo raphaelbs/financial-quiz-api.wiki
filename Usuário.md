@@ -4,7 +4,7 @@ Este documento descreve a entidade do usuário.
 | ------------------ | ------------------------------- | ---------------------------------------- | ----------- | ------ |
 | \_id               | ObjectId                        | Id único                                 | sim         | -      |
 | eula_accepted      | boolean                         | Aceitou termo de licença                 | sim         | false  |
-| investment_profile | [form_output](./form-output.md) | Resultados do questionário de investidor | não         | -      |
+| investment_profile | [form_output](./Formulário Saída.md) | Resultados do questionário de investidor | não         | -      |
 
 ---
 
