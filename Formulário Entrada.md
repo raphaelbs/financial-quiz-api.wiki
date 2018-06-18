@@ -10,7 +10,3 @@ Esta entidade contém campos e seus tipos para apresentação dinâmica. Represe
 | key      | string                                  | Chave para identificação do conteúdo deste formulário   | não         | -      |
 | required | boolean                                 | Obrigatoriedade deste formulário de entrada             | sim         | false  |
 | children | Array<[form_input](Formulário Entrada)>    | Conjunto de formulários de entrada que pertencem a este | não         | -      |
-
----
-
-[[Entidades]]
