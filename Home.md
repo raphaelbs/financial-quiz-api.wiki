@@ -1,11 +1,9 @@
+Api desenvolvida em Nodejs utilizando o framework [Nest](https://docs.nestjs.com/).
+
 ## Demo
 
 Api publicada no `Heroku`:
 https://financial-quiz.herokuapp.com/
-
-## Descrição
-
-Api desenvolvida em Nodejs utilizando o framework [Nest](https://docs.nestjs.com/).
 
 ## Documentação
 
