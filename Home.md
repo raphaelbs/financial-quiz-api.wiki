@@ -13,3 +13,7 @@ Dividida em partes:
 
 - [[Entidades]]
 - [[Implementação]]
+
+## Desafio
+
+Esta Api faz parte do [teste prático](./assets/Desafio.pdf).
