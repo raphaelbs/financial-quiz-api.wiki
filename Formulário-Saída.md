@@ -7,4 +7,4 @@ Esta entidade contém os valores do [[Formulário Entrada]]. Representa os dados
 | \_id                               | ObjectId | Id único                                                            | sim         | -      |
 | question | string      | Pergunta realizada | sim         | sim      |
 | answer | string      | Resposta escolhida/descrita pelo usuário | sim         | -      |
-| children | [[Formulário de Saída]]\[]      | Array de sub Formulários de saida | não         | -      |
+| children | [[Formulário Saída]]\[]      | Array de sub Formulários de saida | não         | -      |
