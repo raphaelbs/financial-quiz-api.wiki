@@ -5,6 +5,6 @@ Esta entidade contém os valores do [[Formulário Entrada]]. Representa os dados
 | Campo                              | Tipo     | Descrição                                                           | Obrigatório | Padrão |
 | ---------------------------------- | -------- | ------------------------------------------------------------------- | ----------- | ------ |
 | \_id                               | ObjectId | Id único                                                            | sim         | -      |
-| question | string      | Pergunta realizada | sim         | sim      |
-| answer | string      | Resposta escolhida/descrita pelo usuário | sim         | -      |
+| question | string      | Pergunta realizada | sim         | -      |
+| answer | string      | Resposta escolhida/descrita pelo usuário | não         | -      |
 | children | [[Formulário Saída]]\[]      | Array de sub Formulários de saida | não         | -      |
